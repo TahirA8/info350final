@@ -1,0 +1,17 @@
+{
+  "name": "final-project-ali",
+  "version": "1.0.0",
+  "description": "Project 4 - my dashboard with an Express back-end, deployed on Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Tahir Ali",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

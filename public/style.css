@@ -1,0 +1,323 @@
+/* Makes padding stay inside the width of boxes and inputs */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #9399a2;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.dashboard {
+    display: flex;
+    gap: 20px;
+}
+
+.box {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 50%;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="color"] {
+    width: 100%;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+
+/* New for Project 2  */
+
+/* Shows a dark outline on the thing you are typing in or tabbed to */
+input:focus,
+select:focus,
+button:focus {
+    outline: 2px solid #333;
+}
+
+/* Error messages under the inputs */
+.error {
+    color: #c62828;
+    font-size: 14px;
+    margin: 5px 0 15px 0;
+    min-height: 18px;
+}
+
+/* The "Your card was updated!" message */
+.success {
+    color: #1e7e34;
+    font-weight: bold;
+}
+
+/* The to-do box goes under the other two boxes */
+.todo-box {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Puts things next to each other in a row */
+.row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.row input {
+    margin-top: 0;
+}
+
+.small-button {
+    width: auto;
+    white-space: nowrap;
+}
+
+select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#task-list {
+    list-style: none;
+    padding: 0;
+}
+
+#task-list li {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+#task-list li:hover {
+    background-color: #f0f2f5;
+}
+
+/* The task text takes up the space in the middle */
+#task-list label {
+    flex-grow: 1;
+    cursor: pointer;
+}
+
+/* A done task is gray and crossed out */
+#task-list .done label {
+    color: #777;
+    text-decoration: line-through;
+}
+
+.delete-button {
+    background-color: #c62828;
+    width: auto;
+    padding: 5px 10px;
+}
+
+.delete-button:hover {
+    background-color: #8e0000;
+}
+/* project 3 + 4 */
+
+/* The garage box goes under the to-do list */
+.garage-box {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Makes the "from my Express API" text smaller and gray */
+.label {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Puts the car form inputs in 2 columns */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.form-grid select {
+    width: 100%;
+    margin-top: 5px;
+}
+
+#notes-input {
+    margin-bottom: 5px;
+}
+
+/* A gray button while it is waiting for the server */
+button:disabled {
+    background-color: #999;
+    cursor: wait;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+#car-count {
+    font-weight: bold;
+    color: #555;
+}
+
+/* The message above the cars */
+.status {
+    padding: 10px;
+    border-radius: 4px;
+}
+
+/* Each type of message has its own color */
+.status.loading {
+    background-color: #e7f1ff;
+    color: #0056b3;
+}
+
+.status.success {
+    background-color: #e6f4ea;
+    color: #1e7e34;
+}
+
+.status.error {
+    background-color: #fdecea;
+    color: #c62828;
+}
+
+.status.info {
+    background-color: #f0f2f5;
+    color: #555;
+}
+
+/* Puts the car cards next to each other and wraps them to the next line */
+#car-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.car-card {
+    width: 230px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-left: 5px solid #007bff;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* The card moves up a little when you hover on it */
+.car-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.car-card h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+/* Next target cars get an orange line instead of blue */
+.car-card.target {
+    border-left: 5px solid #e8590c;
+}
+
+/* The little Owned / Next Target tag */
+.badge {
+    display: inline-block;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 10px;
+    background-color: #e7f1ff;
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+/* Puts the See Notes button on its own line under the tag */
+.car-card .small-button {
+    display: block;
+    margin-top: 10px;
+}
+
+.car-card.target .badge {
+    background-color: #fff0e6;
+    color: #e8590c;
+}
+
+.details {
+    font-size: 14px;
+}
+
+/* Hides the notes until See Notes is clicked */
+.hidden {
+    display: none;
+}
+
+.no-results {
+    color: #777;
+    font-style: italic;
+}
+
+/* PHONE SCREENS */
+/* When the screen is smaller than 700px, stack everything on top of each other */
+@media (max-width: 700px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .box {
+        width: 100%;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .row {
+        flex-wrap: wrap;
+    }
+
+    .car-card {
+        width: 100%;
+    }
+}

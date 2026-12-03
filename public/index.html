@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- This makes the page fit on a phone screen -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Personal Dashboard</h1>
+
+        <div class="dashboard">
+
+            <!-- Input Form -->
+            <div class="box">
+                <h2>Enter Your Info</h2>
+                <!-- novalidate turns off the browser pop-ups so my own messages show -->
+                <form id="user-form" novalidate>
+                    <label for="name-input">Name:</label><br>
+                    <input type="text" id="name-input" placeholder="Type your name">
+                    <p class="error" id="name-error"></p>
+
+                    <label for="email-input">Email:</label><br>
+                    <input type="email" id="email-input" placeholder="Type your email">
+                    <p class="error" id="email-error"></p>
+
+                    <label for="color-input">Favorite Color:</label><br>
+                    <input type="color" id="color-input" value="#007bff"><br><br>
+
+                    <button type="submit">Update Card</button>
+                    <p class="success" id="form-message"></p>
+                </form>
+            </div>
+
+            <!-- Profile Card -->
+            <div class="box" id="profile-box">
+                <h2>Profile Card</h2>
+                <p><strong>Name:</strong> <span id="card-name">Tahir Ali</span></p>
+                <p><strong>Email:</strong> <span id="card-email">alit2@vcu.edu</span></p>
+                <p><strong>Favorite Color:</strong> <span id="card-color">Blue</span></p>
+            </div>
+
+        </div>
+
+        <!-- To-Do List (project 2) -->
+        <div class="box todo-box">
+            <h2>My To-Do List</h2>
+
+            <form id="task-form">
+                <label for="task-input">New Task:</label>
+                <div class="row">
+                    <input type="text" id="task-input" placeholder="Type a task">
+                    <button type="submit" class="small-button">Add Task</button>
+                </div>
+                <p class="error" id="task-error"></p>
+            </form>
+
+            <div class="row">
+                <label for="filter-select">Show:</label>
+                <select id="filter-select">
+                    <option value="all">All tasks</option>
+                    <option value="active">Not done</option>
+                    <option value="done">Done</option>
+                </select>
+
+                <button type="button" id="sort-button" class="small-button" title="Put the tasks in alphabetical order">Sort A-Z</button>
+            </div>
+
+            <ul id="task-list"></ul>
+
+            <p id="task-count"></p>
+        </div>
+
+        <!-- My Garage (project 4) - the data comes from my own Express API now -->
+        <div class="box garage-box">
+            <!-- The name comes from the GARAGE_NAME environment variable on the server -->
+            <h2><span id="garage-name">My Garage</span> <span class="label">from my Express API</span></h2>
+
+            <!-- Form to add a car with a POST request -->
+            <form id="car-form" novalidate>
+                <div class="form-grid">
+                    <div>
+                        <label for="make-input">Make:</label>
+                        <input type="text" id="make-input" placeholder="Nissan">
+                    </div>
+                    <div>
+                        <label for="model-input">Model:</label>
+                        <input type="text" id="model-input" placeholder="350Z">
+                    </div>
+                    <div>
+                        <label for="year-input">Year (optional):</label>
+                        <input type="number" id="year-input" placeholder="2006">
+                    </div>
+                    <div>
+                        <label for="status-input">Status:</label>
+                        <select id="status-input">
+                            <option value="Owned">Owned</option>
+                            <option value="Next Target">Next Target</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label for="notes-input">Notes (optional):</label>
+                <input type="text" id="notes-input" placeholder="Anything about this car">
+
+                <p class="error" id="car-error"></p>
+                <button type="submit" id="add-car-button" title="Send this car to my API">Add Car</button>
+            </form>
+
+            <hr>
+
+            <div class="row">
+                <label for="car-filter">Show:</label>
+                <select id="car-filter">
+                    <option value="all">All cars</option>
+                    <option value="Owned">Owned</option>
+                    <option value="Next Target">Next Target</option>
+                </select>
+
+                <button type="button" id="refresh-button" class="small-button" title="Get the cars from the API again">Refresh</button>
+            </div>
+
+            <p id="car-count"></p>
+
+            <p id="car-status"></p>
+
+            <div id="car-list"></div>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+    <script src="api.js"></script>
+    <script src="cars.js"></script>
+</body>
+</html>
