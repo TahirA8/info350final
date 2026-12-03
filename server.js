@@ -111,5 +111,5 @@ app.use('/api', function(req, res) {
 // START THE SERVER
 app.listen(PORT, function() {
     console.log('Server is running on port ' + PORT);
-    console.log('Garage name is: ' + Tahir's Garage );
+    console.log('Garage name is: ' + GARAGE_NAME);
 });
