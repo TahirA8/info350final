@@ -41,8 +41,8 @@ let cars = [
     { id: 3, make: 'Mazda', model: 'Miata', year: '1992', status: 'Owned', notes: 'Small, light and so fun on back roads.' },
     { id: 4, make: 'Acura', model: 'RSX', year: '2003', status: 'Owned', notes: 'The good old K24' },
     { id: 5, make: 'Acura', model: 'TSX', year: '2005', status: 'Owned', notes: 'The comfy daily driver.' },
-    { id: 6, make: 'BMW', model: '328i', year: 2011, status: 'Owned', notes: 'My first BMW.' },
-    { id: 7, make: 'BMW', model: '3 Series (E46)', year: '2004', status: 'Owned', notes: 'The older 3 Series. Classic shape.' },
+    { id: 6, make: 'BMW', model: '328i', year: 2011, status: 'Owned', notes: 'My second BMW.' },
+    { id: 7, make: 'BMW', model: '3 Series (E46)', year: '2004', status: 'Owned', notes: 'My first German car. The older 3 Series.' },
     { id: 8, make: 'Chevrolet', model: 'Corvette C5 Z06', year: '', status: 'Next Target', notes: 'Time to try some American muscle..' },
     { id: 9, make: 'Motorcycle', model: '(still deciding)', year: '', status: 'Next Target', notes: 'Want to get a bike soon and start learning how to ride.' }
 ];
